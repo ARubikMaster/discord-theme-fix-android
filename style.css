@@ -1,0 +1,6 @@
+/* Pixel 6 Pro Screen Protector Fix */
+nav[aria-label="Servers sidebar"],
+[class^="guilds_"],
+.wrapper_fea3ef {
+    margin-left: 15px !important; 
+}
